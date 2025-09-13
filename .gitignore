@@ -1,0 +1,102 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Virtual Environments
+qgenai_venv/
+venv/
+env/
+ENV/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.production
+.env.staging
+*.env
+config.json
+secrets.json
+
+# API Keys (additional protection)
+*api_key*
+*secret*
+*token*
+
+# Logs
+logs/
+*.log
+log_*.txt
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+question_generator.db
+
+# Uploads and Generated Files
+uploads/
+processed/
+artifacts/
+exports/
+temp/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# FastAPI/Uvicorn
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Redis
+dump.rdb
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Claude Code
+.claude/
+
+# OS generated files
+*.tmp
+*.temp
+
+# Security
+ssl/
+certificates/
+keys/
+private/

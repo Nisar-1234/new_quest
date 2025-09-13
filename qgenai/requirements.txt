@@ -1,0 +1,77 @@
+# Core FastAPI and ASGI - TESTED WORKING VERSIONS
+fastapi==0.116.1
+starlette==0.47.3
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# LangChain Core (NOT community) - TESTED WORKING VERSIONS
+langchain-core==0.3.76
+langchain-openai==0.3.33
+langchain-anthropic==0.3.20
+
+# Database and ORM
+sqlalchemy[asyncio]>=2.0.0
+alembic>=1.13.0
+aiosqlite==0.21.0
+
+# Redis and Background Tasks
+redis[hiredis]>=5.0.0
+celery[redis]>=5.3.0
+rq>=1.15.0
+
+# Data Validation and Serialization
+pydantic>=2.5.0
+typing-extensions>=4.8.0
+marshmallow>=3.20.0
+cattrs>=23.2.0
+
+# AI and ML Libraries - TESTED WORKING VERSIONS
+openai==1.107.2
+anthropic==0.67.0
+tiktoken==0.11.0
+sentence-transformers>=2.2.0
+transformers>=4.30.0
+
+# Document Processing - Simplified unstructured
+pypdf>=3.17.0
+python-docx>=1.1.0
+pdfplumber>=0.10.0
+mammoth>=1.6.0
+pillow>=10.0.0
+
+# Vector Stores and Embeddings - Fixed faiss version
+chromadb>=0.4.0
+qdrant-client>=1.7.0
+faiss-cpu>=1.8.0
+
+# Export and File Handling
+reportlab>=4.0.0
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# Utilities and Helpers
+python-dotenv>=1.0.0
+pydantic-settings>=2.1.0
+structlog>=23.2.0
+rich>=13.7.0
+
+# HTTP and Async
+httpx>=0.25.0
+aiofiles>=23.2.0
+aioredis>=2.0.0
+
+# Monitoring and Observability - Optional for now
+prometheus-client>=0.19.0
+
+# Development and Testing - Optional
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.11.0
+isort>=5.12.0
+
+# Security
+cryptography>=41.0.0
+bcrypt>=4.1.0
+
+# JSON Schema and Validation
+jsonschema>=4.20.0
